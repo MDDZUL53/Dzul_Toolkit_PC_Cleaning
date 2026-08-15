@@ -1,0 +1,12 @@
+Logs/
+Reports/
+*.log
+Health_*.html
+*.tmp
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vscode/
+.idea/
+*.bak
+*.old

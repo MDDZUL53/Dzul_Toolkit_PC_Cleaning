@@ -1,0 +1,18 @@
+DZUL TOOLKIT V2.2 - STATIC UPDATE CHECK
+======================================
+
+[PASS] Branding V2.2: shell updated
+[PASS] Defender optional prompt: Y/n prompt present
+[PASS] Live elapsed display: live scan status present
+[PASS] Background scan job: scan runs in background job
+[PASS] 30 minute warning: long scan warning included
+[PASS] Third party AV safe skip: Defender unavailable can skip
+[PASS] No forced format: none
+[PASS] No DiskPart: none
+[PASS] No CHKDSK /F: none
+[PASS] Brace balance: 214 / 214
+[PASS] Paren balance: 156 / 156
+
+TOTAL: 11 PASS / 0 FAIL
+
+Nota: Runtime Defender/UAC perlu diuji pada Windows sebenar melalui PILOT_TEST.bat.

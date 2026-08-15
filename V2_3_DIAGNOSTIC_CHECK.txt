@@ -1,0 +1,23 @@
+DZUL TOOLKIT V2.3 - DIAGNOSTIC STATIC CHECK
+============================================
+
+[PASS] V2.3 branding: updated
+[PASS] Live diagnostic function: present
+[PASS] Menu 4 uses live diagnostic: present
+[PASS] Diagnostic has visible progress: step output present
+[PASS] Drive C CIM fallback: dual method
+[PASS] System disk fallback: dual method
+[PASS] Defender failure nonfatal: warn and continue
+[PASS] Top processes: present
+[PASS] Diagnostic report: HTML stage present
+[PASS] Diagnostic fatal catch: shell stays open
+[PASS] Brace balance: 307 open / 307 close
+[PASS] Paren balance: 237 open / 237 close
+[PASS] No format: safe
+[PASS] No diskpart: safe
+[PASS] No chkdsk /F: safe
+[PASS] No reg delete: safe
+
+TOTAL: 16 PASS / 0 FAIL
+
+Runtime Windows test: pilih [7] PILOT TEST dahulu, kemudian [4] Diagnostic.
